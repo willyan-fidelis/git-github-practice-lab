@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/GitHubPractice/GitHubPractice.csproj" />
+  <Project Path="tests/GitHubPractice.Tests/GitHubPractice.Tests.csproj" />
+</Solution>
