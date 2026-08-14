@@ -2,6 +2,8 @@
 
 Um pequeno projeto .NET 10 criado para praticar Git e GitHub sem medo de estragar um projeto real.
 
+O aplicativo exibe uma saudação de bom dia, boa tarde ou boa noite de acordo com o horário local.
+
 ## Executar
 
 ```powershell
